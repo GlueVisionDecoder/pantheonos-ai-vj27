@@ -1,4 +1,4 @@
-# 
+# Exclusivo PantheonOS predefinições. Com ética de IA e treinamento de modelos — otimizado para máximo desempenho.
 
 
 
